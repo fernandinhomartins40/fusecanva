@@ -81,7 +81,7 @@
     "gifenc": "^1.0.3",
     "jspdf": "^4.2.1",
     "jszip": "^3.10.2",
-    "konva": "^10.9.0",
+    "konva": "^10.11.0",
     "lucide-react": "^0.468.0",
     "qrcode": "^1.5.4",
     "react": "^19.3.1",
@@ -91,15 +91,15 @@
   "devDependencies": {
     "@types/node": "^24.19.2",
     "@types/qrcode": "^1.5.6",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "fake-indexeddb": "^6.2.6",
     "jsqr": "^1.4.0",
-    "oxlint": "^1.88.0",
+    "oxlint": "^1.95.0",
     "pdfjs-dist": "^6.4.299",
     "pngjs": "^5.0.0",
     "typescript": "~6.0.3",
-    "vite": "^8.3.4"
+    "vite": "^8.4.0"
   }
 }
